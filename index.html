@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gopal Ghar | Laddu Gopal Shringar</title>
+<meta name="description" content="Laddu Gopal ke liye haath se bana shringar - Mukut, Mala, Payal, Full Shringar Set">
+<meta name="theme-color" content="#8a2c1d">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪔</text></svg>">
+<style>
+:root{--bg:#fdf6ec;--card:#fff;--ink:#3b2416;--muted:#8a7462;--brand:#8a2c1d;--brand2:#b23a25;--accent:#d98324;--ok:#1b7f4b;--warn:#b26a00;--bad:#b3261e;--line:#eddfcd;--shadow:0 6px 22px rgba(90,45,10,.08)}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45;-webkit-font-smoothing:antialiased}
+button,input,textarea,select{font:inherit;color:inherit}
+img{max-width:100%}
+[hidden]{display:none!important}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;background:linear-gradient(135deg,#8a2c1d,#b23a25);color:#fff;box-shadow:0 2px 12px rgba(60,20,5,.25)}
+.brand{display:flex;align-items:center;gap:10px;cursor:pointer;min-width:0}
+.logo{width:42px;height:42px;flex:none;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe3a3,#f2b552);font-size:22px;box-shadow:0 0 0 2px rgba(255,255,255,.35)}
+.brand h1{margin:0;font-size:19px;letter-spacing:.3px;font-family:Georgia,"Times New Roman",serif}
+.brand p{margin:0;font-size:11px;opacity:.9}
+.top-actions{display:flex;gap:8px;flex:none}
+.icon-btn{position:relative;width:40px;height:40px;border-radius:12px;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:18px;cursor:pointer;display:grid;place-items:center}
+.icon-btn:hover{background:rgba(255,255,255,.26)}
+.badge{position:absolute;top:-4px;right:-4px;min-width:19px;height:19px;padding:0 5px;border-radius:10px;background:#ffd166;color:#5b2a00;font-size:11px;font-weight:700;display:grid;place-items:center}
+main{max-width:1040px;margin:0 auto;padding:14px 14px 90px}
+.notice{margin:0 0 12px;padding:10px 12px;border-radius:12px;background:#fff3cd;color:#6b4a00;border:1px solid #f1d68a;font-size:14px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:14px;cursor:pointer;white-space:nowrap}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:12px}
+.card{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);cursor:pointer;border:1px solid #f6ead9;transition:transform .15s ease,box-shadow .15s ease}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(90,45,10,.14)}
+.thumb{position:relative;aspect-ratio:1/1;background:radial-gradient(circle at 50% 40%,#fff5e3,#f7dfb8);display:grid;place-items:center;font-size:46px;overflow:hidden}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .body{padding:10px 11px 12px}
+.card .cat{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--accent);font-weight:700}
+.card h3{margin:2px 0 6px;font-size:15px;line-height:1.3}
+.prow{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.price{font-weight:800;color:var(--brand);font-size:16px}
+.price.big{font-size:24px}
+.mrp{color:var(--muted);font-size:13px}
+.oos{display:inline-block;margin-top:6px;font-size:12px;color:var(--bad);font-weight:600}
+.empty{padding:40px 10px;text-align:center;color:var(--muted)}
+.empty .big{font-size:46px;margin-bottom:8px}
+.panel{background:#fff;border-radius:18px;padding:16px;box-shadow:var(--shadow);border:1px solid #f6ead9}
+.panel h2{margin:6px 0 12px;font-size:20px;font-family:Georgia,serif}
+.link{background:none;border:0;padding:0;color:var(--brand);cursor:pointer;font-size:14px;font-weight:600}
+.lbl{display:block;margin:12px 0 5px;font-size:13px;font-weight:600;color:#5a4030}
+input,textarea,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:#fffdf9;outline:none}
+input:focus,textarea:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(217,131,36,.18)}
+textarea{resize:vertical}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 16px;border-radius:12px;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:600;text-decoration:none;color:var(--ink)}
+.btn.primary{background:linear-gradient(135deg,#8a2c1d,#b23a25);color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(138,44,29,.25)}
+.btn.green{background:#1b7f4b;color:#fff;border-color:transparent}
+.btn.wide{width:100%;margin-top:12px}
+.btn.small{padding:5px 10px;font-size:12px;border-radius:9px}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.btn:active{transform:translateY(1px)}
+.summary{background:#fffaf2;border:1px dashed #ecd6b8;border-radius:13px;padding:11px 12px;margin-bottom:6px}
+.sline{display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:14px}
+.sline.total{border-top:1px solid var(--line);margin-top:6px;padding-top:9px;font-size:16px;font-weight:800;color:var(--brand)}
+.payopts{display:grid;gap:8px}
+.payopt{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;border:1px solid var(--line);border-radius:13px;background:#fffdf9;cursor:pointer}
+.payopt input{width:auto;margin-top:3px;accent-color:var(--brand)}
+.payopt small{color:var(--muted)}
+.overlay{position:fixed;inset:0;background:rgba(40,20,8,.45);z-index:40;display:flex;align-items:flex-end;justify-content:center}
+.sheet{width:100%;max-width:560px;max-height:88vh;overflow:auto;background:#fff;border-radius:20px 20px 0 0;z-index:41;padding:14px 16px 22px;box-shadow:0 -8px 30px rgba(40,20,8,.25)}
+@media(min-width:640px){.overlay{align-items:center}.sheet{border-radius:20px}}
+.sheet-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.sheet-head h2{margin:0;font-size:19px;font-family:Georgia,serif}
+.sheet-head .icon-btn{background:#f6ead9;color:var(--ink)}
+.pimg{position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:radial-gradient(circle at 50% 40%,#fff5e3,#f7dfb8);display:grid;place-items:center;font-size:60px}
+.pimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.desc{color:#5a4030;font-size:14px;white-space:pre-line}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opt{padding:7px 13px;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:14px}
+.opt.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.qty{display:inline-flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:11px;overflow:hidden}
+.qty button{width:40px;height:38px;border:0;background:#fff7ec;font-size:19px;cursor:pointer}
+.qty span{min-width:40px;text-align:center;font-weight:700}
+.citem{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.citem .nm{font-weight:600;font-size:14px}
+.citem .sub{font-size:12px;color:var(--muted)}
+.amount{font-size:34px;font-weight:800;color:var(--brand);text-align:center;margin:6px 0}
+.paybox{background:#fffaf2;border:1px solid #f0dcbe;border-radius:15px;padding:14px;margin-top:12px}
+.upirow{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#fff;border:1px solid var(--line);border-radius:11px;padding:9px 11px;margin:10px 0;font-size:14px;flex-wrap:wrap}
+.qr{display:block;width:210px;max-width:70%;margin:10px auto;border-radius:12px;border:1px solid var(--line)}
+.utr{margin-top:14px;border-top:1px dashed #e3cba8;padding-top:4px}
+.status{margin-top:12px;padding:10px 12px;border-radius:11px;background:#f3efe8;font-size:14px;text-align:center}
+.status.ok{background:#e3f4ea;color:#145c37;font-weight:600}
+.status.bad{background:#fde7e5;color:#8a1c15;font-weight:600}
+.status.wait{background:#fff3cd;color:#6b4a00}
+.oid{font-size:20px;font-weight:800;letter-spacing:.5px;color:var(--brand);text-align:center}
+.center{text-align:center}
+.ok-emoji{font-size:52px;text-align:center;margin:4px 0}
+footer{max-width:1040px;margin:0 auto;padding:0 14px 30px;color:var(--muted);font-size:13px;text-align:center}
+.wa-float{position:fixed;right:14px;bottom:14px;z-index:30;width:54px;height:54px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:26px;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.22)}
+.toast{position:fixed;left:50%;bottom:84px;transform:translateX(-50%) translateY(20px);background:#3b2416;color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.small{font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand" onclick="goHome()">
+    <div class="logo">🪔</div>
+    <div><h1>Gopal Ghar</h1><p>Laddu Gopal ke liye haath se bana shringar</p></div>
+  </div>
+  <div class="top-actions">
+    <button class="icon-btn" onclick="openTrack()" title="Order dekho" aria-label="Order dekho">🔎</button>
+    <button class="icon-btn" onclick="openCart()" title="Cart" aria-label="Cart">🛒<span id="cartCount" class="badge" hidden>0</span></button>
+  </div>
+</header>
+
+<main>
+  <section id="view-shop">
+    <div class="notice" id="notice" hidden></div>
+    <div class="chips" id="chips"></div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden><div class="big">🪔</div><p>Abhi koi shringar add nahi hua hai.<br>Thodi der me phir dekho.</p></div>
+  </section>
+  <section id="view-checkout" hidden></section>
+  <section id="view-result" hidden></section>
+  <section id="view-track" hidden></section>
+</main>
+
+<footer id="foot"></footer>
+<a id="waFloat" class="wa-float" target="_blank" rel="noopener" hidden aria-label="WhatsApp">💬</a>
+
+<div id="overlay" class="overlay" hidden onclick="if(event.target===this)closeSheet()">
+  <div id="sheet" class="sheet" role="dialog" aria-modal="true"></div>
+</div>
+<div id="toast" class="toast"></div>
+
+<script>
+const SB_URL = 'https://tfwuljybxahryblyerak.supabase.co';
+const SB_KEY = 'sb_publishable_0pNpo70GSMFj8pS8rhxtCA_AqlIhGmZ';
+const HD = {apikey: SB_KEY, Authorization: 'Bearer ' + SB_KEY, 'Content-Type': 'application/json'};
+const CATS = ['Mukut', 'Mala', 'Payal', 'Full Shringar Set'];
+const STATUS_TEXT = {Pending: 'Order mila hai. Payment ka intezaar hai.', Confirmed: 'Confirm ho gaya! 🎉', Shipped: 'Bhej diya gaya hai 🚚', Delivered: 'Deliver ho gaya hai ✅', Cancelled: 'Ye order cancel ho gaya hai.'};
+const STATUS_CLASS = {Pending: 'wait', Confirmed: 'ok', Shipped: 'ok', Delivered: 'ok', Cancelled: 'bad'};
+
+let settings = null, products = [], category = 'All', cart = [];
+let sheetMode = null, currentOrder = null, pollTimer = null, lastUtr = '';
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+
+function money(n, force2) {
+  n = Number(n) || 0;
+  const paise = Math.round(n * 100) % 100 !== 0;
+  return '₹' + n.toLocaleString('en-IN', {minimumFractionDigits: (force2 || paise) ? 2 : 0, maximumFractionDigits: 2});
+}
+function toast(msg) {
+  const t = $('toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove('show'), 2600);
+}
+function showNotice(msg) { const n = $('notice'); n.textContent = msg; n.hidden = false; }
+function waNum() { return String((settings && settings.whatsapp) || '').replace(/\D/g, ''); }
+function waLink(text) {
+  const n = waNum(); if (!n) return '#';
+  return 'https://wa.me/' + (n.length === 10 ? '91' : '') + n + '?text=' + encodeURIComponent(text);
+}
+function copyText(t) {
+  if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(t).then(() => toast('Copy ho gaya'), () => prompt('Copy karo:', t)); }
+  else prompt('Copy karo:', t);
+}
+
+async function api(path, opts) {
+  opts = opts || {};
+  const res = await fetch(SB_URL + path, Object.assign({}, opts, {headers: Object.assign({}, HD, opts.headers || {})}));
+  const txt = await res.text();
+  let data = null; try { data = txt ? JSON.parse(txt) : null; } catch (e) { data = txt; }
+  if (!res.ok) {
+    const msg = (data && (data.message || data.error_description || data.hint || data.error)) || ('Error ' + res.status);
+    throw new Error(msg);
+  }
+  return data;
+}
+const rpc = (fn, body) => api('/rest/v1/rpc/' + fn, {method: 'POST', body: JSON.stringify(body)});
+
+/* ---------- data ---------- */
+async function loadData(silent) {
+  try {
+    const [s, p] = await Promise.all([
+      api('/rest/v1/settings?select=*&id=eq.1'),
+      api('/rest/v1/products?select=*&order=created_at.desc')
+    ]);
+    settings = (s && s[0]) || null;
+    products = p || [];
+    $('notice').hidden = true;
+    renderShop();
+    renderFoot();
+    updateCartCount();
+    if (!$('view-checkout').hidden) updateEstimate();
+  } catch (e) {
+    if (!silent) showNotice('Data load nahi hua. Internet check karke page refresh karo.');
+  }
+}
+
+function renderFoot() {
+  const s = settings || {};
+  $('foot').innerHTML = `Sawal ho to WhatsApp karo: <a href="${waLink('Namaste, mujhe Gopal Ghar ke shringar ke baare me janna hai.')}" target="_blank" rel="noopener">${esc(s.whatsapp || '')}</a><br>Gopal Ghar · ${esc(s.store_name || '')}`;
+  const f = $('waFloat');
+  if (waNum()) { f.href = waLink('Namaste, mujhe Gopal Ghar ke shringar ke baare me janna hai.'); f.hidden = false; }
+}
+
+/* ---------- shop ---------- */
+function renderShop() {
+  const cats = ['All'].concat(CATS);
+  products.forEach(p => { if (p.category && !cats.includes(p.category)) cats.push(p.category); });
+  if (!cats.includes(category)) category = 'All';
+  $('chips').innerHTML = cats.map(c => `<button class="chip${c === category ? ' on' : ''}" onclick="setCategory('${esc(c)}')">${c === 'All' ? 'Sab' : esc(c)}</button>`).join('');
+  const list = products.filter(p => category === 'All' || p.category === category);
+  $('empty').hidden = list.length > 0;
+  $('grid').innerHTML = list.map(p => {
+    const off = p.mrp && Number(p.mrp) > Number(p.price);
+    const disc = off ? Math.round((1 - Number(p.price) / Number(p.mrp)) * 100) : 0;
+    return `<article class="card" onclick="openProduct('${p.id}')">
+      <div class="thumb">${p.image ? `<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" onerror="this.remove()">` : ''}<span>🪔</span></div>
+      <div class="body">
+        <div class="cat">${esc(p.category || '')}</div>
+        <h3>${esc(p.name)}</h3>
+        <div class="prow"><span class="price">${money(p.price)}</span>${off ? `<s class="mrp">${money(p.mrp)}</s>` : ''}${disc >= 5 ? `<span class="small">${disc}% off</span>` : ''}</div>
+        ${p.in_stock ? '' : '<span class="oos">Stock me nahi</span>'}
+      </div>
+    </article>`;
+  }).join('');
+}
+function setCategory(c) { category = c; renderShop(); window.scrollTo({top: 0, behavior: 'smooth'}); }
+
+/* ---------- sheet ---------- */
+function openSheet() { $('overlay').hidden = false; document.body.style.overflow = 'hidden'; }
+function closeSheet() { $('overlay').hidden = true; document.body.style.overflow = ''; sheetMode = null; }
+
+function openProduct(id) {
+  const p = products.find(x => x.id === id); if (!p) return;
+  const sizes = Array.isArray(p.sizes) ? p.sizes : [];
+  const off = p.mrp && Number(p.mrp) > Number(p.price);
+  sheetMode = 'product';
+  $('sheet').innerHTML = `
+    <div class="sheet-head"><h2>${esc(p.name)}</h2><button class="icon-btn" onclick="closeSheet()" aria-label="Band karo">✕</button></div>
+    <div class="pimg">${p.image ? `<img src="${esc(p.image)}" alt="${esc(p.name)}" onerror="this.remove()">` : ''}<span>🪔</span></div>
+    <div class="prow" style="margin-top:10px"><span class="price big">${money(p.price)}</span>${off ? `<s class="mrp">${money(p.mrp)}</s>` : ''}</div>
+    <p class="small">${esc(p.category || '')}${p.weight ? ' · ' + p.weight + ' g' : ''}</p>
+    ${p.description ? `<p class="desc">${esc(p.description)}</p>` : ''}
+    ${sizes.length ? `<span class="lbl">Size chuno</span><div class="opts" id="sizeOpts">${sizes.map((s, i) => `<button type="button" class="opt${i === 0 ? ' on' : ''}" data-size="${esc(s)}" onclick="pickSize(this)">${esc(s)}</button>`).join('')}</div>` : ''}
+    <span class="lbl">Kitne chahiye</span>
+    <div class="qty"><button type="button" onclick="stepQty(-1)" aria-label="Kam">−</button><span id="qtyVal" data-q="1">1</span><button type="button" onclick="stepQty(1)" aria-label="Zyada">+</button></div>
+    ${p.in_stock ? `<button class="btn primary wide" onclick="addToCart('${p.id}')">Cart me daalo</button>` : `<button class="btn wide" disabled>Abhi stock me nahi</button>`}`;
+  openSheet();
+}
+function pickSize(btn) {
+  document.querySelectorAll('#sizeOpts .opt').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+}
+function stepQty(d) {
+  const el = $('qtyVal'); if (!el) return;
+  let q = (+el.dataset.q || 1) + d; if (q < 1) q = 1; if (q > 20) q = 20;
+  el.dataset.q = q; el.textContent = q;
+}
+
+/* ---------- cart ---------- */
+function saveCart() { try { localStorage.setItem('gg_cart', JSON.stringify(cart)); } catch (e) {} updateCartCount(); }
+function cartLines() {
+  return cart.map(c => { const p = products.find(x => x.id === c.id); return p ? {c, p} : null; }).filter(Boolean);
+}
+function cartSubtotal() { return cartLines().reduce((s, l) => s + Number(l.p.price) * l.c.qty, 0); }
+function cartWeight() { return cartLines().reduce((s, l) => s + (Number(l.p.weight) || 500) * l.c.qty, 0); }
+function updateCartCount() {
+  const n = cart.reduce((s, c) => s + c.qty, 0);
+  const b = $('cartCount'); b.textContent = n; b.hidden = n === 0;
+}
+function addToCart(id) {
+  const p = products.find(x => x.id === id); if (!p || !p.in_stock) return;
+  const sel = document.querySelector('#sizeOpts .opt.on');
+  const size = sel ? sel.dataset.size : '';
+  const qty = +($('qtyVal').dataset.q || 1);
+  const ex = cart.find(c => c.id === id && c.size === size);
+  if (ex) ex.qty = Math.min(20, ex.qty + qty); else cart.push({id, size, qty});
+  saveCart(); closeSheet(); toast('Cart me daal diya 🛒');
+}
+function setCartQty(i, d) {
+  const c = cart[i]; if (!c) return;
+  c.qty += d;
+  if (c.qty < 1) cart.splice(i, 1); else if (c.qty > 20) c.qty = 20;
+  saveCart();
+  if (!cart.length) { closeSheet(); return; }
+  openCart();
+}
+function removeCart(i) { cart.splice(i, 1); saveCart(); if (!cart.length) closeSheet(); else openCart(); }
+
+function openCart() {
+  const lines = cartLines();
+  if (!lines.length) { toast('Cart khali hai'); return; }
+  sheetMode = 'cart';
+  const sub = cartSubtotal();
+  $('sheet').innerHTML = `
+    <div class="sheet-head"><h2>Aapka cart</h2><button class="icon-btn" onclick="closeSheet()" aria-label="Band karo">✕</button></div>
+    ${lines.map(l => {
+      const i = cart.findIndex(c => c.id === l.p.id && c.size === l.c.size);
+      return `<div class="citem">
+        <div><div class="nm">${esc(l.p.name)}${l.c.size ? ' · ' + esc(l.c.size) : ''}</div>
+        <div class="sub">${money(l.p.price)} × ${l.c.qty} = <b>${money(Number(l.p.price) * l.c.qty)}</b></div></div>
+        <div style="display:flex;align-items:center;gap:6px">
+          <button class="btn small" onclick="setCartQty(${i},-1)" aria-label="Kam">−</button>
+          <b>${l.c.qty}</b>
+          <button class="btn small" onclick="setCartQty(${i},1)" aria-label="Zyada">+</button>
+          <button class="btn small" onclick="removeCart(${i})" aria-label="Hatao">🗑</button>
+        </div>
+      </div>`;
+    }).join('')}
+    <div class="sline total"><span>Samman (subtotal)</span><b>${money(sub)}</b></div>
+    <p class="small">Delivery charge pincode ke hisaab se checkout par judega.</p>
+    <button class="btn primary wide" onclick="openCheckout()">Aage badho →</button>`;
+  openSheet();
+}
+
+/* ---------- charge estimate (same rule as database) ---------- */
+function calcCharge(pin, w) {
+  const r = (settings && settings.rates) || {};
+  const t = r[String(pin || '').slice(0, 2)] || r['default'];
+  if (!t) return 0;
+  const keys = Object.keys(t).map(Number).sort((a, b) => a - b);
+  if (!keys.length) return 0;
+  let k = keys.find(x => x >= w); if (k == null) k = keys[keys.length - 1];
+  return Number(t[k]) || 0;
+}
+function updateEstimate() {
+  const pin = ($('co-pin') && $('co-pin').value || '').trim();
+  const sub = cartSubtotal();
+  const dEl = $('delEst'), tEl = $('totEst'); if (!dEl) return;
+  if (/^\d{6}$/.test(pin)) {
+    const dc = calcCharge(pin, cartWeight());
+    dEl.textContent = money(dc);
+    tEl.textContent = money(sub + dc);
+  } else {
+    dEl.textContent = 'Pincode dalo';
+    tEl.textContent = money(sub);
+  }
+}
+
+/* ---------- views ---------- */
+function show(view) {
+  ['shop', 'checkout', 'result', 'track'].forEach(v => { $('view-' + v).hidden = v !== view; });
+  window.scrollTo(0, 0);
+}
+function goHome() { closeSheet(); clearPoll(); show('shop'); }
+
+function openCheckout() {
+  closeSheet();
+  if (!cartLines().length) { toast('Cart khali hai'); return; }
+  const s = settings || {};
+  const upi = s.upi_enabled !== false, cod = s.cod_enabled !== false;
+  const lines = cartLines(), sub = cartSubtotal();
+  $('view-checkout').innerHTML = `<div class="panel">
+    <button class="link" onclick="goHome()">← Shopping par wapas</button>
+    <h2>Order ki jankari</h2>
+    <div class="summary">
+      ${lines.map(l => `<div class="sline"><span>${esc(l.p.name)}${l.c.size ? ' (' + esc(l.c.size) + ')' : ''} × ${l.c.qty}</span><b>${money(Number(l.p.price) * l.c.qty)}</b></div>`).join('')}
+      <div class="sline"><span>Samman (subtotal)</span><b>${money(sub)}</b></div>
+      <div class="sline"><span>Delivery</span><b id="delEst">Pincode dalo</b></div>
+      <div class="sline total"><span>Total</span><b id="totEst">${money(sub)}</b></div>
+    </div>
+    ${(upi || cod) ? `<form onsubmit="placeOrder(event)" novalidate>
+      <label class="lbl" for="co-name">Aapka naam</label><input id="co-name" autocomplete="name" placeholder="Naam">
+      <label class="lbl" for="co-phone">Mobile number</label><input id="co-phone" inputmode="numeric" maxlength="10" autocomplete="tel" placeholder="10 digit number">
+      <label class="lbl" for="co-address">Poora address</label><textarea id="co-address" rows="3" autocomplete="street-address" placeholder="Ghar, gali, mohalla, sheher, state"></textarea>
+      <label class="lbl" for="co-pin">Pincode</label><input id="co-pin" inputmode="numeric" maxlength="6" autocomplete="postal-code" placeholder="6 digit pincode" oninput="updateEstimate()">
+      <span class="lbl">Payment kaise karoge</span>
+      <div class="payopts">
+        ${upi ? `<label class="payopt"><input type="radio" name="pmode" value="UPI" checked><span><b>UPI se bhejo</b><br><small>FamPay ya koi bhi UPI app. Exact amount bhejna.</small></span></label>` : ''}
+        ${cod ? `<label class="payopt"><input type="radio" name="pmode" value="COD" ${upi ? '' : 'checked'}><span><b>Cash on Delivery</b><br><small>Samman milne par cash do.</small></span></label>` : ''}
+      </div>
+      <button class="btn primary wide" type="submit" id="orderBtn">Order karo</button>
+    </form>` : '<p>Abhi order band hai. WhatsApp par baat karo.</p>'}
+  </div>`;
+  show('checkout');
+  updateEstimate();
+}
+
+/* ---------- place order ---------- */
+async function placeOrder(e) {
+  e.preventDefault();
+  const name = $('co-name').value.trim();
+  const phone = $('co-phone').value.replace(/\D/g, '');
+  const address = $('co-address').value.trim();
+  const pincode = $('co-pin').value.trim();
+  const modeEl = document.querySelector('input[name=pmode]:checked');
+  if (name.length < 2) return toast('Apna naam likho.');
+  if (!/^[6-9]\d{9}$/.test(phone)) return toast('10 digit ka sahi mobile number likho.');
+  if (address.length < 10) return toast('Poora address likho.');
+  if (!/^\d{6}$/.test(pincode)) return toast('6 digit ka sahi pincode likho.');
+  if (!modeEl) return toast('Payment tarika chuno.');
+  const mode = modeEl.value;
+  const btn = $('orderBtn'); btn.disabled = true; btn.textContent = 'Order ban raha hai...';
+  try {
+    const itms = cartLines().map(l => ({id: l.p.id, size: l.c.size || '', qty: l.c.qty}));
+    const res = await rpc('place_order', {cust: {name, phone, address, pincode}, itms, mode});
+    currentOrder = {order_id: res.order_id, pay_amount: Number(res.pay_amount), total: Number(res.total), mode, name, phone, address, pincode, items: itms};
+    cart = []; saveCart();
+    showResult();
+  } catch (err) {
+    toast('Order nahi bana: ' + err.message);
+    btn.disabled = false; btn.textContent = 'Order karo';
+  }
+}
+
+/* ---------- result ---------- */
+function showResult() {
+  const o = currentOrder; if (!o) { goHome(); return; }
+  const waText = o.mode === 'COD'
+    ? `Namaste Gopal Ghar, mera order ${o.order_id} hai. Naam: ${o.name}. Cash on Delivery, total ${money(o.pay_amount)}.`
+    : `Namaste Gopal Ghar, mera order ${o.order_id} hai. Payment ${money(o.pay_amount, true)} UPI se kiya hai.`;
+  let pay = '';
+  if (o.mode === 'UPI') {
+    const s = settings || {};
+    const upiLink = 'upi://pay?pa=' + encodeURIComponent(s.upi_id || '') + '&pn=' + encodeURIComponent(s.payee_name || s.store_name || 'Gopal Ghar') + '&am=' + o.pay_amount.toFixed(2) + '&cu=INR&tn=' + encodeURIComponent(o.order_id);
+    pay = `<div class="paybox">
+      <p class="center" style="margin:0">Sirf itna paisa bhejo 👇</p>
+      <div class="amount">${money(o.pay_amount, true)}</div>
+      <p class="center small" style="margin:0">Paise thode alag hain taaki aapka payment pehchana jaye. UPI note me order code likho: <b>${esc(o.order_id)}</b></p>
+      <div class="upirow"><span>UPI ID: <b>${esc(s.upi_id || '')}</b></span><button class="btn small" onclick="copyText('${esc(s.upi_id || '')}')">Copy</button></div>
+      ${s.qr_url ? `<img class="qr" src="${esc(s.qr_url)}" alt="UPI QR">` : ''}
+      <a class="btn primary wide" href="${esc(upiLink)}">UPI app me kholo</a>
+      <div class="utr">
+        <label class="lbl" for="utr">Payment ke baad UTR / Ref number daalo</label>
+        <input id="utr" inputmode="numeric" placeholder="UTR number" value="${esc(lastUtr)}">
+        <button class="btn wide" id="utrBtn" onclick="sendUtr()">UTR bhejo</button>
+        <p class="small">Paisa bhejne ke baad hi UTR daalo. FamPay/UPI app me "UTR" ya "Ref no" dikhta hai.</p>
+      </div>
+      <div id="payStatus" class="status wait">Payment ka intezaar hai...</div>
+    </div>`;
+  } else {
+    pay = `<div class="paybox center"><div class="ok-emoji">🎉</div><p><b>Order mil gaya!</b></p><p>Samman milne par <b style="font-size:20px;color:var(--brand)">${money(o.pay_amount)}</b> cash dena.</p></div>`;
+  }
+  $('view-result').innerHTML = `<div class="panel">
+    <div class="ok-emoji">🪔</div>
+    <h2 class="center" style="margin-top:0">Order ban gaya</h2>
+    <div class="oid">${esc(o.order_id)}</div>
+    <p class="center small">Order code sambhal ke rakho</p>
+    <div class="summary">
+      <div class="sline"><span>Total samman</span><b>${money(o.total)}</b></div>
+      <div class="sline total"><span>${o.mode === 'UPI' ? 'Bhejne wali amount' : 'Dena hai'}</span><b>${money(o.pay_amount, o.mode === 'UPI')}</b></div>
+    </div>
+    ${pay}
+    <a class="btn green wide" href="${esc(waLink(waText))}" target="_blank" rel="noopener">WhatsApp par order bhejo</a>
+    <button class="btn wide" onclick="goHome()">Shopping par wapas</button>
+    <button class="btn wide" onclick="openTrack()">Order dekho</button>
+  </div>`;
+  show('result');
+  if (o.mode === 'UPI') startPolling(o.order_id);
+}
+
+async function sendUtr() {
+  const o = currentOrder; if (!o) return;
+  const inp = $('utr'); const u = (inp.value || '').trim();
+  if (!/^[A-Za-z0-9]{6,30}$/.test(u)) return toast('Sahi UTR / Ref number daalo.');
+  const btn = $('utrBtn'); btn.disabled = true; btn.textContent = 'Bhej rahe hain...';
+  try {
+    await rpc('submit_utr', {oid: o.order_id, u});
+    lastUtr = u;
+    try { localStorage.setItem('gg_last_utr', u); } catch (e) {}
+    setPayStatus('Pending', 'UTR mil gaya. Payment check ho raha hai...');
+    btn.textContent = 'UTR phir bhejo'; btn.disabled = false;
+    startPolling(o.order_id);
+  } catch (err) {
+    toast('UTR nahi gaya: ' + err.message);
+    btn.disabled = false; btn.textContent = 'UTR bhejo';
+  }
+}
+function setPayStatus(status, text) {
+  const el = $('payStatus'); if (!el) return;
+  el.className = 'status ' + (STATUS_CLASS[status] || '');
+  el.textContent = text || STATUS_TEXT[status] || status;
+}
+function clearPoll() { if (pollTimer) { clearInterval(pollTimer); pollTimer = null; } }
+function startPolling(oid) {
+  clearPoll();
+  let tries = 0;
+  const check = async () => {
+    tries++;
+    try {
+      const st = await rpc('order_status', {oid});
+      if (st === 'Confirmed' || st === 'Cancelled' || st === 'Shipped' || st === 'Delivered') {
+        setPayStatus(st, st === 'Confirmed' ? 'Payment mil gayi! Order confirm ho gaya 🎉' : STATUS_TEXT[st] || st);
+        clearPoll();
+      } else if (tries > 1) {
+        setPayStatus('Pending', 'Payment check ho raha hai... Thoda samay lag sakta hai.');
+      }
+    } catch (e) {}
+    if (tries > 150) clearPoll();
+  };
+  check();
+  pollTimer = setInterval(check, 4000);
+}
+
+/* ---------- track ---------- */
+function openTrack() {
+  closeSheet(); clearPoll();
+  $('view-track').innerHTML = `<div class="panel">
+    <button class="link" onclick="goHome()">← Shopping par wapas</button>
+    <h2>Order dekho</h2>
+    <label class="lbl" for="tr-id">Order code</label>
+    <input id="tr-id" placeholder="GG261220-5738" autocapitalize="characters">
+    <button class="btn primary wide" onclick="lookupOrder()">Dekho</button>
+    <div id="tr-out" class="status" hidden></div>
+  </div>`;
+  show('track');
+}
+async function lookupOrder() {
+  const oid = ($('tr-id').value || '').trim().toUpperCase();
+  const out = $('tr-out'); out.hidden = false; out.className = 'status';
+  if (!oid) { out.textContent = 'Order code likho.'; return; }
+  out.textContent = 'Dekh rahe hain...';
+  try {
+    const st = await rpc('order_status', {oid});
+    if (!st) { out.className = 'status bad'; out.textContent = 'Ye order code nahi mila.'; return; }
+    out.className = 'status ' + (STATUS_CLASS[st] || '');
+    out.textContent = st + ' — ' + (STATUS_TEXT[st] || st);
+  } catch (e) { out.className = 'status bad'; out.textContent = 'Error: ' + e.message; }
+}
+
+/* ---------- init ---------- */
+(function init() {
+  try { cart = JSON.parse(localStorage.getItem('gg_cart') || '[]'); } catch (e) { cart = []; }
+  if (!Array.isArray(cart)) cart = [];
+  try { lastUtr = localStorage.getItem('gg_last_utr') || ''; } catch (e) {}
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) loadData(true); });
+  setInterval(() => { if (!document.hidden) loadData(true); }, 60000);
+  loadData(false);
+})();
+</script>
+</body>
+</html>
