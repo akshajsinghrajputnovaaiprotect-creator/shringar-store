@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="70" y1="30" x2="440" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5a2412"/>
+      <stop offset=".48" stop-color="#2b1209"/>
+      <stop offset="1" stop-color="#120804"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="42%" r="50%">
+      <stop offset="0" stop-color="#f6c76f" stop-opacity=".55"/>
+      <stop offset=".52" stop-color="#df9a3a" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#df9a3a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="135" y1="270" x2="378" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff0c8"/>
+      <stop offset=".45" stop-color="#f4c66f"/>
+      <stop offset="1" stop-color="#c9822a"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="128" y1="294" x2="384" y2="322" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c9822a"/>
+      <stop offset=".5" stop-color="#fff0c8"/>
+      <stop offset="1" stop-color="#c9822a"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="256" y1="96" x2="256" y2="255" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffbe8"/>
+      <stop offset=".4" stop-color="#ffd77b"/>
+      <stop offset="1" stop-color="#e47c22"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="236" r="206" fill="url(#glow)"/>
+  <g opacity=".26" stroke="#f6c76f" stroke-width="3" stroke-linecap="round">
+    <path d="M256 52v28M256 424v28M52 256h28M432 256h28M112 112l20 20M380 380l20 20M400 112l-20 20M132 380l-20 20"/>
+    <path d="M256 88a168 168 0 0 1 168 168" fill="none" opacity=".55"/>
+    <path d="M88 256a168 168 0 0 1 168-168" fill="none" opacity=".55"/>
+  </g>
+  <ellipse cx="256" cy="372" rx="144" ry="28" fill="#000" opacity=".34" filter="url(#soft)"/>
+  <path d="M256 88c-30 47-47 82-38 124 5 23 26 38 49 37 31-1 53-30 47-60-5-28-26-52-58-101z" fill="#e47c22" opacity=".35" filter="url(#soft)"/>
+  <path d="M256 102c-26 44-42 76-34 113 4 21 23 35 44 34 27-1 46-27 41-54-4-25-24-48-51-93z" fill="url(#flame)"/>
+  <path d="M256 162c-9 17-14 30-10 43 2 9 9 14 17 13 11 0 18-10 16-20-2-10-9-20-23-36z" fill="#fff8dd" opacity=".9"/>
+  <path d="M242 224c-3 10-15 19-25 26-8 6-9 16-2 23 6 6 17 5 23-2 8-9 11-25 4-47z" fill="#ffd77b" opacity=".7"/>
+  <path d="M124 303c18 64 73 96 132 96s114-32 132-96c-42 20-85 30-132 30s-90-10-132-30z" fill="url(#gold)"/>
+  <path d="M124 303c42 20 85 30 132 30s90-10 132-30c-30-14-78-22-132-22s-102 8-132 22z" fill="url(#rim)"/>
+  <path d="M163 342c22 20 53 31 93 31s71-11 93-31" fill="none" stroke="#8a4a12" stroke-width="7" opacity=".38" stroke-linecap="round"/>
+  <circle cx="256" cy="290" r="7" fill="#fff4d2" opacity=".95"/>
+  <path d="M126 430c37 18 79 27 130 27s93-9 130-27" fill="none" stroke="#f6c76f" stroke-width="4" opacity=".18" stroke-linecap="round"/>
+</svg>
