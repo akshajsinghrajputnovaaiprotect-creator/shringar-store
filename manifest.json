@@ -1,0 +1,36 @@
+{
+  "id": "/",
+  "name": "Gopal Ghar — Laddu Gopal Shringar",
+  "short_name": "Gopal Ghar",
+  "description": "Laddu Gopal ke liye haath se bana shringar. Order karo, payment karo aur order update ka notification pao.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait-primary",
+  "background_color": "#160c06",
+  "theme_color": "#2a1409",
+  "lang": "hi-IN",
+  "dir": "ltr",
+  "categories": [
+    "shopping",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

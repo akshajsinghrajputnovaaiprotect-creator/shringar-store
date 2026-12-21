@@ -1,0 +1,144 @@
+/* Gopal Ghar customer experience layer.
+   Login, order history, app install, notifications and payment success. */
+
+.gg-avatar{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.gg-avatar-txt{font-size:14px;font-weight:800;letter-spacing:.4px}
+.icon-btn.signed{background:linear-gradient(140deg,rgba(246,199,111,.26),rgba(255,255,255,.08));border-color:rgba(246,199,111,.5);overflow:hidden;padding:0}
+
+.gg-install{display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:18px;margin:0 0 14px;position:relative;overflow:hidden;animation:rise .55s .08s ease both}
+.gg-install::after{content:"";position:absolute;right:-36px;top:-38px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(246,199,111,.24),transparent 68%);pointer-events:none}
+.gg-install-ic{width:46px;height:46px;flex:none;border-radius:15px;display:grid;place-items:center;font-size:23px;background:linear-gradient(140deg,rgba(250,215,149,.28),rgba(223,154,58,.12));border:1px solid rgba(246,199,111,.4);box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+.gg-install-txt{min-width:0;flex:1}
+.gg-install-txt b{display:block;font-size:13.6px;color:#fff4e4;line-height:1.3}
+.gg-install-txt span{display:block;margin-top:3px;font-size:11.5px;color:var(--muted);line-height:1.35}
+.gg-install-act{display:flex;flex-direction:column;gap:6px;flex:none}
+.gg-install-act .btn{padding:8px 12px;font-size:12px;white-space:nowrap}
+.gg-install-on{border-color:rgba(127,224,168,.45);background:rgba(102,224,160,.13);color:#b6f3cf}
+@media(max-width:430px){
+  .gg-install{align-items:flex-start;flex-wrap:wrap}
+  .gg-install-act{width:100%;flex-direction:row}
+  .gg-install-act .btn{flex:1}
+}
+
+.gg-authbox{padding:2px 0}
+.gg-auth-head{text-align:center;margin-bottom:14px}
+.gg-auth-head .gg-seal{width:58px;height:58px;margin:0 auto 9px;border-radius:50%;display:grid;place-items:center;font-size:28px;background:radial-gradient(circle at 35% 28%,#fff0c8,#e8a84e 72%);border:1px solid rgba(255,255,255,.5);box-shadow:0 12px 28px -14px rgba(240,170,70,.9)}
+.gg-auth-head h2{margin:0;font-size:22px}
+.gg-auth-head p{margin:5px 0 0;color:var(--muted);font-size:12.5px;line-height:1.45}
+.gg-google{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:11px 14px;border-radius:13px;border:1px solid rgba(255,255,255,.28);background:#fff;color:#24211f;font-weight:700;font-size:14px;cursor:pointer;transition:transform .16s ease,box-shadow .2s ease,filter .2s ease}
+.gg-google:hover{transform:translateY(-1px);box-shadow:0 16px 30px -20px rgba(0,0,0,.9);filter:brightness(1.02)}
+.gg-google:active{transform:translateY(1px) scale(.997)}
+.gg-google svg{width:20px;height:20px;flex:none}
+.gg-google-hint{text-align:center;font-size:10.8px;color:var(--muted);margin:6px 0 0}
+.gg-or{display:flex;align-items:center;gap:10px;margin:14px 0 2px;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:1.1px}
+.gg-or::before,.gg-or::after{content:"";height:1px;background:rgba(255,255,255,.14);flex:1}
+.gg-authbox .lbl{margin-top:10px}
+.gg-authbox input{background:rgba(255,255,255,.07)}
+.gg-auth-switch{text-align:center;margin-top:12px;font-size:12.5px;color:var(--muted)}
+.gg-auth-switch button{background:none;border:0;color:#f3c87f;font-weight:700;cursor:pointer;padding:3px;font-size:12.5px}
+.gg-auth-msg{margin-top:10px}
+.gg-auth-msg .err,.gg-auth-msg .info{margin-top:0}
+.gg-auth-note{display:flex;gap:8px;align-items:flex-start;margin-top:12px;padding:9px 10px;border-radius:11px;background:rgba(255,212,121,.09);border:1px solid rgba(255,212,121,.22);color:#ffe6ae;font-size:11.5px;line-height:1.4}
+.gg-gate{text-align:center;padding:8px 0 14px}
+.gg-gate .gg-seal{font-size:42px;line-height:1;margin-bottom:8px;filter:drop-shadow(0 8px 18px rgba(246,199,111,.28))}
+.gg-gate h2{margin:0 0 4px}
+.gg-gate p{margin:0 auto;max-width:38ch;color:var(--muted);font-size:13px}
+.gg-divider{display:flex;align-items:center;gap:10px;margin:18px 0 12px;color:var(--muted);font-size:11.5px}
+.gg-divider::before,.gg-divider::after{content:"";height:1px;flex:1;background:rgba(255,255,255,.13)}
+.gg-login-strip{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 11px;border-radius:12px;background:rgba(102,224,160,.1);border:1px solid rgba(127,224,168,.3);font-size:12px;color:#c4f3d9;margin-bottom:11px;flex-wrap:wrap}
+.gg-login-strip button{background:none;border:0;color:#f3c87f;font-weight:700;cursor:pointer;font-size:12px;padding:2px}
+.gg-userline{display:flex;align-items:center;gap:10px}
+.gg-userline .gg-uava{width:46px;height:46px;border-radius:14px;overflow:hidden;display:grid;place-items:center;background:linear-gradient(140deg,#f8d18c,#df9a3a);color:#3a1b02;font-weight:800;font-size:16px;flex:none}
+.gg-userline b{display:block;font-size:14px;color:#fff4e4}
+.gg-userline small{display:block;color:var(--muted);font-size:11.5px;word-break:break-all}
+.gg-account-links{display:grid;gap:8px;margin-top:13px}
+.gg-account-links .btn{justify-content:flex-start;width:100%;text-align:left;padding:11px 13px}
+.gg-account-links .btn small{display:block;font-weight:400;color:var(--muted);font-size:11px;margin-top:1px}
+.gg-status-line{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 11px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.05);font-size:12.5px;margin-top:8px}
+.gg-ok{color:#a9f0c6;font-weight:700}
+.gg-off{color:#ffb3aa;font-weight:700}
+
+.gg-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:0 0 14px}
+.gg-step{position:relative;text-align:center;padding:9px 4px 8px;border-radius:13px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.035);opacity:.62}
+.gg-step span{width:23px;height:23px;margin:0 auto 4px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14)}
+.gg-step b{display:block;font-size:11px;color:#f5e7d7;line-height:1.2}
+.gg-step small{display:block;font-size:9.5px;color:var(--muted);margin-top:1px}
+.gg-step.done{opacity:1;border-color:rgba(127,224,168,.32);background:rgba(102,224,160,.08)}
+.gg-step.done span{background:rgba(102,224,160,.22);color:#a9f0c6;border-color:rgba(127,224,168,.4)}
+.gg-step.active{opacity:1;border-color:rgba(246,199,111,.42);background:rgba(246,199,111,.09);animation:ggStepPulse 2.2s ease-in-out infinite}
+.gg-step.active span{background:linear-gradient(135deg,#fad795,#df9a3a);color:#3a1b02;border-color:transparent}
+@keyframes ggStepPulse{0%,100%{box-shadow:0 0 0 0 rgba(246,199,111,.16)}50%{box-shadow:0 0 0 5px rgba(246,199,111,0)}}
+.gg-pay-note{margin-top:10px;padding:9px 11px;border-radius:12px;border:1px dashed rgba(246,199,111,.3);background:rgba(246,199,111,.06);color:#f2ddb9;font-size:11.7px;line-height:1.45}
+.gg-code-row{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:3px}
+.gg-code-row .btn{padding:4px 9px;font-size:10.5px;border-radius:8px}
+.gg-pay-help{margin-top:10px;display:flex;flex-direction:column;gap:7px}
+.gg-pay-help .btn{font-size:12px;padding:8px 11px}
+
+.gg-orders-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:2px 0 12px}
+.gg-orders-top h2{margin:0}
+.gg-order-card{position:relative;border-radius:17px;padding:13px;margin-bottom:10px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.055);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);box-shadow:0 16px 34px -28px #000,inset 0 1px 0 rgba(255,255,255,.12);animation:rise .38s ease both;transition:border-color .2s ease,transform .2s ease}
+.gg-order-card:hover{border-color:rgba(246,199,111,.28)}
+.gg-order-card.focus{border-color:rgba(246,199,111,.62);box-shadow:0 0 0 1px rgba(246,199,111,.2),0 18px 40px -25px #000}
+.gg-order-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.gg-order-head b{font-family:"Fraunces",Georgia,serif;font-size:17px;letter-spacing:.4px;color:#fff4e4}
+.gg-order-date{display:block;color:var(--muted);font-size:10.7px;margin-top:2px}
+.gg-order-items{margin:9px 0 7px;padding:0;list-style:none}
+.gg-order-items li{display:flex;justify-content:space-between;gap:10px;padding:3px 0;font-size:12px;color:#f0e1d1}
+.gg-order-items li span:last-child{color:var(--muted);flex:none}
+.gg-order-meta{display:flex;justify-content:space-between;gap:9px;flex-wrap:wrap;padding-top:8px;border-top:1px solid rgba(255,255,255,.09);font-size:11.5px;color:var(--muted)}
+.gg-order-meta b{color:#f6c76f}
+.gg-order-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
+.gg-order-actions .btn{padding:6px 9px;font-size:11px;border-radius:9px}
+.gg-order-msg{margin-top:7px;font-size:11.8px;padding:7px 9px;border-radius:9px;background:rgba(255,255,255,.055);color:#ecddcd}
+.gg-order-msg.ok{background:rgba(102,224,160,.12);color:#baf0d0}
+.gg-order-msg.bad{background:rgba(255,120,110,.12);color:#ffb3aa}
+.gg-order-msg.wait{background:rgba(255,212,121,.1);color:#ffe3a8}
+.gg-empty-orders{text-align:center;padding:28px 12px;color:var(--muted)}
+.gg-empty-orders .big{font-size:42px;margin-bottom:7px;opacity:.8}
+
+/* ---------- full screen payment success ---------- */
+.ps-overlay{position:fixed;inset:0;z-index:120;display:grid;place-items:center;padding:18px;overflow:hidden;background:radial-gradient(70% 60% at 50% 0%,rgba(109,37,16,.95),rgba(20,10,5,.98) 62%,#0b0502);opacity:0;visibility:hidden;transition:opacity .35s ease,visibility .35s ease;overscroll-behavior:contain}
+.ps-overlay.show{opacity:1;visibility:visible}
+.ps-overlay::before{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent 0 8deg,rgba(246,199,111,.14) 9deg 10deg,transparent 11deg 28deg,rgba(246,199,111,.1) 29deg 30deg,transparent 31deg);animation:psSpin 34s linear infinite;pointer-events:none;filter:blur(.3px)}
+.ps-glow{position:absolute;width:min(86vw,500px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(246,199,111,.28),rgba(223,154,58,.08) 45%,transparent 70%);filter:blur(22px);animation:psBreathe 3.8s ease-in-out infinite;pointer-events:none}
+.ps-card{position:relative;z-index:2;width:100%;max-width:410px;text-align:center;padding:26px 19px 20px;border-radius:28px;background:linear-gradient(160deg,rgba(60,31,16,.82),rgba(27,14,7,.9));border:1px solid rgba(246,199,111,.34);box-shadow:0 40px 90px -40px #000,inset 0 1px 0 rgba(255,255,255,.18);backdrop-filter:saturate(150%) blur(22px);-webkit-backdrop-filter:saturate(150%) blur(22px);transform:translateY(26px) scale(.96);opacity:0;transition:transform .45s cubic-bezier(.2,.9,.2,1),opacity .35s ease}
+.ps-overlay.show .ps-card{transform:none;opacity:1}
+.ps-check{width:96px;height:96px;margin:0 auto 13px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 28%,rgba(255,246,218,.3),rgba(246,199,111,.08));border:1px solid rgba(246,199,111,.42);box-shadow:0 0 0 10px rgba(246,199,111,.055),0 18px 40px -18px rgba(246,199,111,.35)}
+.ps-check svg{width:61px;height:61px;overflow:visible}
+.ps-check circle{fill:none;stroke:rgba(246,199,111,.28);stroke-width:3}
+.ps-check path{fill:none;stroke:#f8d18c;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:42;stroke-dashoffset:42;filter:drop-shadow(0 3px 8px rgba(246,199,111,.5))}
+.ps-overlay.show .ps-check circle{animation:psRing .65s ease both}
+.ps-overlay.show .ps-check path{animation:psCheck .5s .28s cubic-bezier(.2,.9,.2,1) forwards}
+.ps-kicker{font-size:10.5px;text-transform:uppercase;letter-spacing:2.1px;color:#e8b978;font-weight:700}
+.ps-title{margin:5px 0 1px;font-family:"Fraunces",Georgia,serif;font-size:clamp(26px,7.2vw,34px);line-height:1.1;background:linear-gradient(100deg,#fff6df,#f6c76f 56%,#e0a043);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 16px rgba(0,0,0,.28))}
+.ps-sub{color:#d8c1ab;font-size:12.5px;margin:7px auto 0;max-width:31ch;line-height:1.45}
+.ps-amount{font-family:"Fraunces",Georgia,serif;font-size:clamp(32px,9vw,42px);font-weight:700;color:#fff4dc;margin:12px 0 0;letter-spacing:.4px;animation:psCoin .55s .1s cubic-bezier(.2,.9,.2,1) both}
+.ps-amount small{font-family:"Manrope",sans-serif;display:block;font-size:10px;letter-spacing:1.6px;text-transform:uppercase;color:#c9ae90;font-weight:600;margin-top:1px}
+.ps-order{display:inline-flex;align-items:center;gap:7px;margin:11px 0 4px;padding:6px 11px;border-radius:999px;background:rgba(246,199,111,.1);border:1px solid rgba(246,199,111,.26);font-size:12px;color:#f4dcb5}
+.ps-order b{color:#ffe9c7;letter-spacing:.6px}
+.ps-card .btn{width:100%;margin-top:8px}
+.ps-card .btn:first-of-type{margin-top:15px}
+.ps-note{font-size:10.5px;color:#bfa68f;margin:9px 0 0;line-height:1.4}
+.ps-close{position:absolute;right:12px;top:12px;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.08);color:#f6e8d7;font-size:15px;cursor:pointer;z-index:3;display:grid;place-items:center}
+.ps-confetti{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.ps-confetti i{position:absolute;top:-8vh;width:7px;height:12px;border-radius:2px;opacity:0;animation:psFall linear forwards}
+@keyframes psSpin{to{transform:rotate(360deg)}}
+@keyframes psBreathe{0%,100%{transform:scale(.94);opacity:.7}50%{transform:scale(1.06);opacity:1}}
+@keyframes psRing{from{stroke-dasharray:0 200;opacity:0}to{stroke-dasharray:200 0;opacity:1}}
+@keyframes psCheck{to{stroke-dashoffset:0}}
+@keyframes psCoin{from{opacity:0;transform:translateY(14px) scale(.88)}to{opacity:1;transform:none}}
+@keyframes psFall{0%{opacity:1;transform:translate3d(0,-8vh,0) rotate(0)}85%{opacity:1}100%{opacity:0;transform:translate3d(var(--dx,40px),108vh,0) rotate(var(--rot,560deg))}}
+@media(max-width:390px){.ps-card{padding:22px 14px 17px;border-radius:24px}.ps-check{width:82px;height:82px;margin-bottom:10px}.ps-check svg{width:53px;height:53px}}
+
+.gg-install-steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.gg-install-steps li{display:flex;gap:9px;align-items:flex-start;padding:10px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.045);font-size:12.5px;line-height:1.45}
+.gg-install-steps li b{display:block;color:#fff2dd;font-size:12.5px}
+.gg-install-steps li span{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;background:linear-gradient(140deg,#f8d18c,#df9a3a);color:#3a1b02}
+.gg-install-steps li small{color:var(--muted);font-size:11px}
+.gg-help-row{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+.gg-help-row .btn{flex:1;min-width:120px;font-size:12px}
+
+@media(prefers-reduced-motion:reduce){
+  .ps-overlay::before,.ps-glow,.gg-step.active{animation:none!important}
+  .ps-card,.ps-overlay,.ps-amount{transition:none!important;animation:none!important}
+}
